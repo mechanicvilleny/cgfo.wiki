@@ -1,0 +1,96 @@
+# Requisitions and Purchase Orders
+
+**Chapter:** Procurement
+**Procedure Number:** CGFO-PROC-XX
+**Effective Date:** TBD
+**Last Revised:** TBD
+**Maintained By:** Finance Department
+**Authority:** City of Mechanicville Purchasing Policy
+
+## Overview
+
+Any City purchase exceeding $500 must be initiated through a Requisition before a commitment is made to a vendor. The Requisition triggers an automated budget check and, once approved, automatically generates a Purchase Order (PO) that authorizes the expenditure and must accompany the invoice at payment.
+
+## Scope
+
+This procedure applies to all City departments and staff with purchasing authority. It covers:
+
+- All purchases over $500 paid from City funds
+- Goods and services from outside vendors
+
+This procedure does not cover:
+
+- Purchases of $500 or less — no Requisition required; retain receipts per department policy
+- Payroll and employee reimbursements
+- Emergency purchases — follow the separate emergency procurement procedure
+
+## Key Thresholds
+
+- $500.01 and above — Requisition required
+- $5,000.01 and above — Requisition required; Finance Department review required before a PO is issued
+
+## Requisition Statuses
+
+After submission, a Requisition will receive one of three statuses:
+
+- **Approved —** Budget check passed and all review requirements are met. A PO is automatically generated.
+- **In Review —** Budget check passed but the purchase is $5,000.01 or more. Finance Department must review before a PO is issued.
+- **Denied —** Budget check failed due to insufficient funds in the requested account. No PO will be issued.
+
+## Procedure
+
+### A. Submit a Requisition
+
+1. **Department Staff —** Before contacting a vendor or committing to any purchase over $500, complete the [Mechanicville Requisition Form](https://www.cognitoforms.com/SaQus1/MechanicvilleRequisitionForm).
+2. **Department Staff —** Include the following on the form:
+   - Department name and requestor name
+   - Vendor name and description of goods or services
+   - Estimated total cost
+   - Budget line / account number to be charged
+   - Justification for the purchase
+3. **Department Staff —** Submit the form. The system will automatically run a budget check against the identified account and assign a status.
+
+### B. Budget Check and Status Outcomes
+
+**If status is Approved (purchase under $5,000.01 and budget is available):**
+
+4. **System —** Generates a Purchase Order automatically and notifies the requestor.
+5. **Department Staff —** Proceeds to Section C.
+
+**If status is In Review (purchase is $5,000.01 or more and budget is available):**
+
+6. **System —** Routes the Requisition to Finance Department for review and notifies the requestor that the item is pending review.
+7. **Finance Department —** Reviews the Requisition for compliance, account coding, and necessity.
+8. **Finance Department —** If approved, the system generates a PO and notifies the requestor. If denied, Finance notifies the requestor with the reason.
+9. **Department Staff —** If the PO is issued, proceeds to Section C. If denied, contacts Finance to discuss options or submits a Budget Transfer (see Section D).
+
+**If status is Denied (budget check failed — insufficient funds):**
+
+10. **System —** Notifies the requestor that the Requisition is denied. No PO is issued.
+11. **Department Staff —** Does not contact the vendor or commit to the purchase. Proceeds to Section D.
+
+### C. Using the Purchase Order
+
+12. **Department Staff —** Receives the PO by email or system notification and sends it to the vendor before or when placing the order.
+13. **Vendor —** Provides goods or services and issues an invoice referencing the PO number.
+14. **Department Staff —** Confirms receipt of goods or services, then submits the invoice together with the PO to Finance for payment.
+15. **Finance Department —** Matches the invoice to the PO, verifies receipt, and processes payment per the City's invoice payment procedure.
+
+### D. Budget Transfer After a Denied Requisition
+
+16. **Department Staff —** Submits a Budget Transfer Request to Finance, identifying the account with available funds to be transferred and the account to receive the funds.
+17. **Finance Department —** Reviews the request and, if funds are available, processes the transfer.
+18. **Department Staff —** Once Finance confirms the transfer is complete, resubmits the Requisition. The system will run a new budget check.
+
+## Important Reminders
+
+- Do not commit to a vendor before a PO is in hand. Unauthorized commitments may not be honored for payment.
+- The PO must accompany the invoice when submitted to Finance. Invoices without a matching PO will be returned to the department.
+- A separate Requisition is required for each purchase over $500. Purchases may not be split to stay under the threshold.
+- Contact Finance with questions about budget availability before submitting a Requisition.
+
+## Related Documents
+
+- Budget Transfer Request Procedure
+- Invoice Payment Procedure
+- City of Mechanicville Purchasing Policy
