@@ -6,5 +6,5 @@ Welcome to the City of Mechanicville, NY City Guide to Financial Operations (CGF
 
 - - - - - - ## About This Guide
 ## Main Sections
-- (./Financial-Policies)
+./Financial-Policies
 - - - - ```
