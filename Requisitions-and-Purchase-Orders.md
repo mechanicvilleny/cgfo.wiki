@@ -7,18 +7,18 @@
 
 ## Overview
 
-Any City purchase exceeding $500 must be initiated through a Requisition before a commitment is made to a vendor. The Requisition triggers an automated budget check and, once approved, automatically generates a Purchase Order (PO) that authorizes the expenditure and must accompany the invoice at payment.
+Any City purchase of $500 or more must be initiated through a Requisition before a commitment is made to a vendor. The Requisition triggers an automated budget check and, once approved, automatically generates a Purchase Order (PO) that is emailed to the vendor, authorizes the expenditure, and must accompany the invoice at payment.
 
 ## Scope
 
 This procedure applies to all City departments and staff with purchasing authority. It covers:
 
-- All purchases over $500 paid from City funds
+- All purchases of $500 or more paid from City funds
 - Goods and services from outside vendors
 
 This procedure does not cover:
 
-- Purchases of $500 or less — no Requisition required; retain receipts per department policy
+- Purchases under $500 — no Requisition required; retain receipts per department policy
 - Payroll and employee reimbursements
 - Emergency purchases — follow the separate emergency procurement procedure
 
@@ -26,15 +26,15 @@ This procedure covers budget authorization and PO issuance only. Depending on th
 
 ## Key Thresholds
 
-- $500.01 and above — Requisition required
-- $5,000.01 and above — Requisition required; Finance Department review required before a PO is issued
+- $500 and over — Requisition required
+- $5,000 and over — Requisition required; Finance Department review required before a PO is issued
 
 ## Requisition Statuses
 
 After submission, a Requisition will receive one of three statuses:
 
 - **Approved —** Budget check passed and all review requirements are met. A PO is automatically generated.
-- **In Review —** Budget check passed but the purchase is $5,000.01 or more. Finance Department must review before a PO is issued.
+- **In Review —** Budget check passed but the purchase is $5,000 or more. Finance Department must review before a PO is issued.
 - **Denied —** Budget check failed due to insufficient funds in the requested account. No PO will be issued.
 
 Budget figures reflect the most recent account data loaded into the system, which Finance updates periodically rather than in real time. If you believe a balance is out of date, contact Finance before submitting a Requisition.
@@ -43,7 +43,7 @@ Budget figures reflect the most recent account data loaded into the system, whic
 
 ### A. Submit a Requisition
 
-1. **Department Staff —** Before contacting a vendor or committing to any purchase over $500, complete the [Mechanicville Requisition Form](https://www.cognitoforms.com/SaQus1/MechanicvilleRequisitionForm).
+1. **Department Staff —** Before contacting a vendor or committing to any purchase of $500 or more, complete the [Mechanicville Requisition Form](https://www.cognitoforms.com/SaQus1/MechanicvilleRequisitionForm).
 2. **Department Staff —** Include the following on the form:
    - Department name and requestor name
    - Vendor name and description of goods or services
@@ -54,12 +54,12 @@ Budget figures reflect the most recent account data loaded into the system, whic
 
 ### B. Budget Check and Status Outcomes
 
-**If status is Approved (purchase under $5,000.01 and budget is available):**
+**If status is Approved (purchase under $5,000 and budget is available):**
 
 4. **System —** Generates a Purchase Order automatically and notifies the requestor.
 5. **Department Staff —** Proceeds to Section C.
 
-**If status is In Review (purchase is $5,000.01 or more and budget is available):**
+**If status is In Review (purchase is $5,000 or more and budget is available):**
 
 6. **System —** Routes the Requisition to Finance Department for review and notifies the requestor that the item is pending review.
 7. **Finance Department —** Reviews the Requisition for compliance, account coding, and necessity.
@@ -73,7 +73,7 @@ Budget figures reflect the most recent account data loaded into the system, whic
 
 ### C. Using the Purchase Order
 
-12. **Department Staff —** Receives the PO by email or system notification and sends it to the vendor before or when placing the order.
+12. **System —** Automatically emails the PO to the vendor and notifies the Department Staff that it has been sent.
 13. **Vendor —** Provides goods or services and issues an invoice referencing the PO number.
 14. **Department Staff —** Confirms receipt of goods or services, then submits the invoice together with the PO to Finance for payment.
 15. **Finance Department —** Matches the invoice to the PO, verifies receipt, and processes payment per the City's invoice payment procedure.
@@ -88,7 +88,7 @@ Budget figures reflect the most recent account data loaded into the system, whic
 
 - Do not commit to a vendor before a PO is in hand. Unauthorized commitments may not be honored for payment.
 - The PO must accompany the invoice when submitted to Finance. Invoices without a matching PO will be returned to the department.
-- A separate Requisition is required for each purchase over $500. Purchases may not be split to stay under the threshold.
+- A separate Requisition is required for each purchase of $500 or more. Purchases may not be split to stay under the threshold.
 - Contact Finance with questions about budget availability before submitting a Requisition.
 
 ## Related Documents
