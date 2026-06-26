@@ -1,11 +1,9 @@
 # Requisitions and Purchase Orders
 
 **Chapter:** Procurement
-**Procedure Number:** CGFO-PROC-XX
-**Effective Date:** TBD
-**Last Revised:** TBD
+**Effective Date:** 7/1/2026
+**Last Revised:** 6/26/2026
 **Maintained By:** Finance Department
-**Authority:** City of Mechanicville Purchasing Policy
 
 ## Overview
 
@@ -24,6 +22,8 @@ This procedure does not cover:
 - Payroll and employee reimbursements
 - Emergency purchases — follow the separate emergency procurement procedure
 
+This procedure covers budget authorization and PO issuance only. Depending on the purchase amount, the City's Purchasing Policy may separately require obtaining quotes or a competitive bid — confirm requirements with Finance before contacting a vendor.
+
 ## Key Thresholds
 
 - $500.01 and above — Requisition required
@@ -36,6 +36,8 @@ After submission, a Requisition will receive one of three statuses:
 - **Approved —** Budget check passed and all review requirements are met. A PO is automatically generated.
 - **In Review —** Budget check passed but the purchase is $5,000.01 or more. Finance Department must review before a PO is issued.
 - **Denied —** Budget check failed due to insufficient funds in the requested account. No PO will be issued.
+
+Budget figures reflect the most recent account data loaded into the system, which Finance updates periodically rather than in real time. If you believe a balance is out of date, contact Finance before submitting a Requisition.
 
 ## Procedure
 
@@ -91,6 +93,6 @@ After submission, a Requisition will receive one of three statuses:
 
 ## Related Documents
 
-- Budget Transfer Request Procedure
-- Invoice Payment Procedure
-- City of Mechanicville Purchasing Policy
+- Budget Transfer Request Procedure *(to be published)*
+- Invoice Payment Procedure *(to be published)*
+- [Financial Policies](Financial-Policies) — City purchasing policy and related financial policies
