@@ -1,8 +1,9 @@
 # Payroll
 
-Procedures covering payroll wage deductions and retirement contribution administration.
+Procedures covering payroll wage deductions, time and attendance administration, and retirement contribution administration.
 
 ## Procedures
 
+- [Payroll Time and Attendance Administration](./Payroll-Time-and-Attendance-Administration) — Timesheet Review and Approval in Paychex Flex
 - [Payroll Overpayment Recovery](./Payroll-Overpayment-Recovery) — Non-Court Order Wage Deductions
 - [Payroll NYSLRS Retirement Contribution Deficiencies](./Payroll-NYSLRS-Retirement-Contribution-Deficiencies) — Employee Notification and Payroll Deduction Procedure
