@@ -40,5 +40,5 @@ To ensure all employee time is accurately recorded, approved, and submitted on t
 
 ### Related Resources
 
-- Training video: *Overview of Paychex Time and Attendance* — available 
+- Training video: *Overview of Paychex Time and Attendance* — available at: 
 <iframe src="https://mechanicvilleny-my.sharepoint.com/personal/lauren_cappola_mechanicvilleny_gov/_layouts/15/embed.aspx?UniqueId=980e3196-5344-4574-bf18-94cca39355bc&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="basictimeadministertraining 1.mp4"></iframe>
