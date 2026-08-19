@@ -7,3 +7,4 @@ Procedures covering payroll wage deductions, time and attendance administration,
 - [Payroll Time and Attendance Administration](./Payroll-Time-and-Attendance-Administration) — Timesheet Review and Approval in Paychex Flex
 - [Payroll Overpayment Recovery](./Payroll-Overpayment-Recovery) — Non-Court Order Wage Deductions
 - [Payroll NYSLRS Retirement Contribution Deficiencies](./Payroll-NYSLRS-Retirement-Contribution-Deficiencies) — Employee Notification and Payroll Deduction Procedure
+- [Paychex Flex Management Checklist](./Paychex-Flex-Management-Checklist) — Daily and Weekly Tasks for Managing Time and Attendance
