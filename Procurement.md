@@ -1,6 +1,10 @@
 # Procurement
 
-Procedures covering purchasing, requisitions, and purchase orders.
+Policies and procedures covering purchasing, requisitions, and purchase orders.
+
+## Policies
+
+- [Procurement Policy](./Procurement-Policy)
 
 ## Procedures
 
