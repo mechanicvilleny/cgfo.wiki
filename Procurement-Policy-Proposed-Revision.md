@@ -8,7 +8,7 @@
 
 ## Overview
 
-This proposed policy replaces the procurement rules in Code Chapter 42. It fixes the conflicting thresholds the State Comptroller identified, adds rules for professional services, designates a purchasing agent to review every purchase that requires competition, and requires all purchases to go through the City's electronic requisition system with documentation attached before a purchase order is issued.
+This proposed policy replaces the procurement rules in Code Chapter 42. It fixes the conflicting thresholds the State Comptroller identified (setting one $3,000 line for quotes), adds rules for professional services, designates a purchasing agent to review every purchase that requires competition, and requires all purchases to go through the City's electronic requisition system with documentation attached before a purchase order is issued.
 
 ## 1. Purpose, authority and scope
 
@@ -28,22 +28,22 @@ This proposed policy replaces the procurement rules in Code Chapter 42. It fixes
 | --- | --- |
 | City Council | Adopts and annually reviews this policy; approves contracts over $10,000; directs any contract for extensions or new construction (Charter § 69); awards formal bids and professional services contracts over $10,000; audits claims and orders payment. Acts by majority of the entire Council (3 votes). |
 | Mayor | Signs all contracts in the City's name (Charter § 9(B)). |
-| Purchasing Agent (Commissioner of Finance, or Deputy) | Reviews every requisition of $2,000 or more for required competition and documentation before a PO is issued; approves sole-source and emergency justifications; keeps the procurement files; reports compliance to the Council quarterly. May return any requisition that does not comply. |
+| Purchasing Agent (Commissioner of Finance, or Deputy) | Reviews every requisition of $3,000 or more for required competition and documentation before a PO is issued; approves sole-source and emergency justifications; keeps the procurement files; reports compliance to the Council quarterly. May return any requisition that does not comply. |
 | Commissioner of Finance | Confirms available appropriations on every requisition; issues monthly budget status reports to department heads and the Council; files vouchers; countersigns checks (Charter § 11). |
 | Commissioner of Accounts | Receives and opens sealed bids; files executed contracts; certifies Council payment orders; countersigns checks (Charter §§ 10, 11). |
 | Department heads | Plan purchases, obtain quotes, bids or proposals, attach documentation to the requisition, and approve claims before audit (Charter §§ 15(A), 62). May not commit to a vendor before a PO is issued. |
 
 ## 3. Competition required
 
-Use the **estimated total cost**, including all like items expected to be bought in the fiscal year (January–December). Splitting purchases to stay under a threshold is prohibited. Amounts shown include the upper figure (for example, "$5,000 to $20,000" includes exactly $20,000).
+Use the **estimated total cost**, including all like items expected to be bought in the fiscal year (January–December). Splitting purchases to stay under a threshold is prohibited. Each band begins where the one before it ends, so every amount falls in exactly one band; "to" includes the upper figure (for example, "$5,000 to $10,000" includes exactly $10,000).
 
 **Purchases** (supplies, materials, equipment, non-professional services)
 
 | Estimated cost | Minimum competition | Approval |
 | --- | --- | --- |
 | Under $500 | Purchaser's discretion; keep the receipt | Department head |
-| $500 to $2,000 | Purchaser's discretion; requisition and PO required | Department head; budget check |
-| Over $2,000 to under $5,000 | 2 documented quotes (written, or oral recorded on the quote log) | Purchasing Agent |
+| $500 to under $3,000 | Purchaser's discretion; requisition and PO required | Department head; budget check |
+| $3,000 to under $5,000 | 2 documented quotes (written, or oral recorded on the quote log) | Purchasing Agent |
 | $5,000 to $10,000 | 3 written quotes | Purchasing Agent |
 | Over $10,000 to $20,000 | 3 written quotes | Purchasing Agent; **Council approval** |
 | Over $20,000 | Formal sealed bid under GML § 103 | Council awards |
@@ -52,7 +52,7 @@ Use the **estimated total cost**, including all like items expected to be bought
 
 | Estimated cost | Minimum competition | Approval |
 | --- | --- | --- |
-| Under $5,000 | 2 documented quotes if over $2,000; otherwise discretion | Department head / Purchasing Agent |
+| Under $5,000 | 2 documented quotes from $3,000; otherwise discretion | Department head / Purchasing Agent |
 | $5,000 to $10,000 | 2 written proposals | Purchasing Agent |
 | Over $10,000 to under $20,000 | 2 written proposals | Purchasing Agent; **Council approval** |
 | $20,000 to $35,000 | 3 written proposals | Purchasing Agent; **Council approval** |
@@ -70,8 +70,8 @@ Professional services need specialized skill, training or licensure (for example
 
 | Estimated annual cost | Required |
 | --- | --- |
-| Up to $2,000 | Department head's documented selection |
-| Over $2,000 to $10,000 | Written proposals from at least 2 qualified firms |
+| Under $3,000 | Department head's documented selection |
+| $3,000 to $10,000 | Written proposals from at least 2 qualified firms |
 | Over $10,000 | Written Request for Proposals (RFP) or Request for Qualifications (RFQ) sent to at least 3 qualified firms and posted on the City website; Council awards by resolution |
 
 **Every professional services file contains:** the RFP or RFQ, the list of firms solicited, proposals received, a scoring sheet using the published criteria (qualifications, experience, approach, cost), the reason the firm was selected, and the Council resolution awarding the contract.
@@ -109,9 +109,9 @@ No quotes, proposals or bids are required for the purchases below. Every excepti
 
 All purchases of $500 or more go through the City's electronic [Requisitions and Purchase Orders](./Requisitions-and-Purchase-Orders) procedure. Handwritten purchase orders are no longer used.
 
-1. **Requisition.** The department enters the requisition with vendor, estimated cost, budget account and justification, and **attaches the quotes, proposals, bid award or exception justification** required above. The system does not accept a requisition of $2,000 or more without attachments.
+1. **Requisition.** The department enters the requisition with vendor, estimated cost, budget account and justification, and **attaches the quotes, proposals, bid award or exception justification** required above. The system does not accept a requisition of $3,000 or more without attachments.
 2. **Budget check.** Finance confirms an available appropriation on every requisition. If funds are short, the requisition is denied until a budget transfer is approved.
-3. **Purchasing Agent review ($2,000 or more).** The Purchasing Agent confirms the correct method was used and documented before approving.
+3. **Purchasing Agent review ($3,000 or more).** The Purchasing Agent confirms the correct method was used and documented before approving.
 4. **Council approval (over $10,000).** The requisition is held until the Council approves; the resolution number is recorded on the PO.
 5. **PO issued.** No commitment to a vendor is made before the PO is issued.
 6. **Receipt and invoice.** The department confirms delivery and sends the invoice with the PO number to Finance.
