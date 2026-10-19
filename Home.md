@@ -10,6 +10,7 @@ The CGFO documents the City's financial and administrative procedures by chapter
 
 ### Main Sections
 
+- [Budget](./Budget)
 - [Payroll](./Payroll)
 - [Procurement](./Procurement)
 - [Communications](./Communications)
