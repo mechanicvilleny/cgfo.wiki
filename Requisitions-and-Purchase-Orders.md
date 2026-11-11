@@ -1,98 +1,194 @@
 # Requisitions and Purchase Orders
 
 **Chapter:** Procurement
-**Effective Date:** 7/1/2026
-**Last Revised:** 6/26/2026
+**Effective Date:** 11/12/2026
+**Last Revised:** 11/11/2026
 **Maintained By:** Finance Department
 
 ## Overview
 
-Any City purchase of $500 or more must be initiated through a Requisition before a commitment is made to a vendor. The Requisition triggers an automated budget check and, once approved, automatically generates a Purchase Order (PO) that is emailed to the vendor, authorizes the expenditure, and must accompany the invoice at payment.
+Any City purchase of $500 or more starts with a **Requisition** in the City's finance system, **[MMFS → Requisitions](https://int.mmfs.online/requisitions)**, before anything is ordered from a vendor. The system checks the budget, routes the requisition to your commissioner (and to Finance when required) and, once approved, issues a **Purchase Order (PO)**. The same requisition then carries the invoice, your confirmation that the goods arrived, and Finance's payment record.
+
+The system follows the City's purchasing procedure, **R·A·P·R·A·P**:
+
+| Step | What it means | In MMFS |
+|---|---|---|
+| **R** Requisition | A requisition is submitted. | New requisition, then **Submit**. |
+| **A** Approve | It is approved before anyone buys. **No approval, no purchase.** | Your commissioner approves; Finance also approves at $5,000 and over. Then the PO is issued. |
+| **P** Purchase | You make the purchase. | Download the PO and send it to the vendor. |
+| **R** Receive | You receive what you bought. | Attach the invoice and confirm receipt. |
+| **A** Approve | You approve what you received. | Your receipt confirmation is the approval (it goes back to your commissioner only if the invoice is higher than the PO). |
+| **P** Payment | The vendor is paid. | Finance records the payment; the requisition is **Paid**. |
+
+The **Purchasing procedure** link at the top of every Requisitions page opens a printable copy of this guide.
+
+**The Cognito requisition form was retired on 11/11/2026.** Do not use old bookmarks; the old form now points here. See [Requisitions entered before 11/12/2026](#requisitions-entered-before-11122026).
 
 ## Scope
 
 This procedure applies to all City departments and staff with purchasing authority. It covers:
 
 - All purchases of $500 or more paid from City funds
-- Goods and services from outside vendors
+- Goods and services from outside vendors, including credit-card purchases and standing orders (for example, auto-delivered fuel)
 
 This procedure does not cover:
 
-- Purchases under $500 — no Requisition required; retain receipts per department policy
+- Purchases under $500 — no Requisition required; keep receipts per department policy
 - Payroll and employee reimbursements
-- Emergency purchases — follow the separate emergency procurement procedure
 
-This procedure covers budget authorization and PO issuance only. Depending on the purchase amount, the City's Purchasing Policy may separately require obtaining quotes or a competitive bid — confirm requirements with Finance before contacting a vendor.
+## Signing In and Access
+
+- Sign in to MMFS with your City login. **Requisitions** and **Vendors** are under **FINANCES** in the left menu.
+- Everyone except Read-Only users can raise a requisition. You are always the requester — you cannot raise one on someone else's behalf.
+- You can charge only the departments assigned to your user profile. If you cannot add a line, or the system says "Ask Finance to assign your departments," contact Finance.
+- Your requisitions go to the commissioner on your user profile. If the system says "Ask Finance to assign your commissioner," contact Finance.
 
 ## Key Thresholds
 
-- $500 and over — Requisition required
-- $5,000 and over — Requisition required; Finance Department review required before a PO is issued
+| Amount (grand total) | What is required |
+|---|---|
+| Under $500 | No requisition. |
+| $500 to $4,999.99 | Requisition; **commissioner** approval issues the PO. |
+| $5,000 and over | Requisition; commissioner **and Finance** approval before the PO is issued. |
+| Council approval = Yes (any amount) | Goes to Finance after the commissioner. |
+
+**Quotes** (checked by the system when you submit, based on the grand total and purchase type):
+
+| Purchase type | No quotes | 2 verbal quotes | 3 written quotes | Sealed bid |
+|---|---|---|---|---|
+| **All others** (Supplies/Services) | under $3,000 | $3,000 – $4,999.99 | $5,000 – $20,000 | over $20,000 |
+| **Public Works** (Construction/Repairs) | under $5,000 | — | $5,000 – $35,000 | over $35,000 |
+
+- Three written quotes need **at least one quote document** attached (one file holding all three is fine).
+- A sealed bid needs bid notes and at least one bid document.
+- If an exception applies — piggyback/state contract, emergency, sole source or professional services — choose it and give a justification instead of quotes. See the [Procurement Policy](Procurement-Policy).
+
+## Two Kinds of Requisition
+
+The first question on the form is **"Has this purchase already been made?"**
+
+| | **No, I need a PO** (the normal case) | **Yes, I have the invoice** (after the fact) |
+|---|---|---|
+| Use for | Anything not yet ordered | Credit-card purchases, standing orders such as fuel, emergencies |
+| Invoice | Added later, when it arrives | Attached when you create the requisition |
+| PO issued | Yes, after approval | No — the requisition number is the reference |
+| After commissioner approval | PO issued (or Finance first at $5,000+) | Goes straight to Finance for payment |
+
+After-the-fact requisitions must give a reason (credit card, standing order, emergency or other). They are flagged for the approvers.
 
 ## Requisition Statuses
 
-After submission, a Requisition will receive one of three statuses:
+| Status | Meaning | Who acts next |
+|---|---|---|
+| **Draft** | Saved, not submitted. No number yet. Does not hold any budget. | You |
+| **Awaiting commissioner** | Submitted; waiting for your commissioner. | Commissioner |
+| **Awaiting Finance approval** | $5,000 or more, or council approval needed. | Finance |
+| **PO issued — awaiting invoice** | PO issued. Waiting in **your queue** for the invoice. | You |
+| **Invoice over PO — awaiting commissioner** | The invoice is higher than the PO. | Commissioner |
+| **Awaiting payment** | Invoice attached, receipt confirmed. | Finance |
+| **Paid** | Finance recorded the payment. | — |
+| **Rejected** | Rejected with a reason. Final — use **Copy as new** to start again. | You |
+| **Void** | Withdrawn or cancelled. Final. | — |
 
-- **Approved —** Budget check passed and all review requirements are met. A PO is automatically generated.
-- **In Review —** Budget check passed but the purchase is $5,000 or more. Finance Department must review before a PO is issued.
-- **Denied —** Budget check failed due to insufficient funds in the requested account. No PO will be issued.
-
-Budget figures reflect the most recent account data loaded into the system, which Finance updates periodically rather than in real time. If you believe a balance is out of date, contact Finance before submitting a Requisition.
+A submitted requisition **holds its amount against the budget line** from the moment it is submitted until it is Paid, Rejected or Void, so two people cannot spend the same dollars.
 
 ## Procedure
 
-### A. Submit a Requisition
+```mermaid
+flowchart LR
+  A["<b>1 · You</b><br/>Create and submit.<br/>Budget check runs."] --> B["<b>2 · Commissioner</b><br/>Approves"]
+  B -->|"under $5,000"| D["<b>PO issued</b><br/>You send it<br/>to the vendor"]
+  B -->|"$5,000 and over"| C["<b>3 · Finance</b><br/>Approves"]
+  C --> D
+  D --> E["<b>4 · You</b><br/>Attach invoice,<br/>confirm receipt"]
+  E --> F["<b>5 · Finance</b><br/>Records payment"]
+  F --> G(["Paid"])
+```
 
-1. **Department Staff —** Before contacting a vendor or committing to any purchase of $500 or more, complete the [Mechanicville Requisition Form](https://www.cognitoforms.com/SaQus1/MechanicvilleRequisitionForm).
-2. **Department Staff —** Include the following on the form:
-   - Department name and requestor name
-   - Vendor name and description of goods or services
-   - Estimated total cost
-   - Budget line / account number to be charged
-   - Justification for the purchase
-3. **Department Staff —** Submit the form. The system will automatically run a budget check against the identified account and assign a status.
+### A. Create and submit the requisition
 
-### B. Budget Check and Status Outcomes
+1. **Department Staff —** Before contacting a vendor to order, open **Requisitions → New requisition**.
+2. **Department Staff —** Answer **"Has this purchase already been made?"** (No, I need a PO / Yes, I have the invoice).
+3. **Department Staff —** Fill in the form, top to bottom:
+   - **Vendor** — start typing to pick an existing vendor, or **Add new vendor**. Check the address and email.
+   - **PO instructions** (need-a-PO only, optional) — **Deliver by** date, **Ship to / deliver to**, and instructions for the vendor. These print on the PO.
+   - **Purchase type** — *Public Works* or *All others*. It is preset for you; change it if needed.
+   - **Internal note** (optional) — for approvers and Finance only; never printed on the PO.
+   - **Line items** — for each line pick **Fund → Department → Budget line**, then the description, quantity and unit price. The panel shows the line's **Budget · Spent · Open · Available**, and **Available after this** turns red if you would go over.
+   - **Procurement** — the section shows what quotes are needed for your total. Enter the quotes and attach the quote documents, or choose an exception and justify it.
+   - **Council approval** — Yes or No.
+   - **Additional attachments** (optional) — spec sheets, emails, photos.
+   - **Certification** — tick the box.
+4. **Department Staff —** **Save draft** at any time, or **Submit**. On submit the system:
+   - checks every budget line has enough Available (blocked if not — see Section F);
+   - checks the quote requirements;
+   - assigns the requisition number (for example **2026-163**) and sends it to your commissioner.
 
-**If status is Approved (purchase under $5,000 and budget is available):**
+The requisition date is the day you submit. For an already-purchased requisition you may enter the real purchase date (not a future date).
 
-4. **System —** Generates a Purchase Order automatically and notifies the requestor.
-5. **Department Staff —** Proceeds to Section C.
+### B. Approval
 
-**If status is In Review (purchase is $5,000 or more and budget is available):**
+5. **Commissioner —** Opens **Requisitions → Waiting for my approval** (also shown on the Dashboard) and **approves** or **rejects** with a reason. A commissioner's own requisition is approved automatically at this step.
+6. **Finance Department —** For $5,000 and over, or when council approval is Yes, reviews under **Requisitions → Finance queue** and approves or rejects.
 
-6. **System —** Routes the Requisition to Finance Department for review and notifies the requestor that the item is pending review.
-7. **Finance Department —** Reviews the Requisition for compliance, account coding, and necessity.
-8. **Finance Department —** If approved, the system generates a PO and notifies the requestor. If denied, Finance notifies the requestor with the reason.
-9. **Department Staff —** If the PO is issued, proceeds to Section C. If denied, contacts Finance to discuss options or submits a Budget Transfer (see Section D).
+Nobody can approve, pay or return their own requisition.
 
-**If status is Denied (budget check failed — insufficient funds):**
+### C. Purchase Order — send it to the vendor
 
-10. **System —** Notifies the requestor that the Requisition is denied. No PO is issued.
-11. **Department Staff —** Does not contact the vendor or commit to the purchase. Proceeds to Section D.
+7. **System —** Issues the PO as soon as the last required approval is given. The status becomes **PO issued — awaiting invoice**.
+8. **Department Staff —** Opens the requisition, clicks **Purchase Order (PDF)**, and sends it to the vendor. **The system does not email POs to vendors at this time** — you send it yourself.
+9. **Department Staff —** Places the order. The vendor's invoice must show the **PO number**.
 
-### C. Using the Purchase Order
+The PO the vendor sees has no budget account codes, internal notes or quotes. The internal **Requisition (PDF)** has everything and is available at any status after submit.
 
-12. **System —** Automatically emails the PO to the vendor and notifies the Department Staff that it has been sent.
-13. **Vendor —** Provides goods or services and issues an invoice referencing the PO number.
-14. **Department Staff —** Confirms receipt of goods or services, then submits the invoice together with the PO to Finance for payment.
-15. **Finance Department —** Matches the invoice to the PO, verifies receipt, and processes payment per the City's invoice payment procedure.
+### D. Receive and attach the invoice
 
-### D. Budget Transfer After a Denied Requisition
+10. **Department Staff —** When the goods or services and the invoice arrive, opens the requisition from **My queue** and clicks **Attach invoice**: invoice number, invoice date, the invoice file, and the amount on each line (prefilled from the PO).
+11. **Department Staff —** Ticks **"I received these goods/services,"** enters the date received, and submits.
+    - Invoice equal to or less than the PO → **Awaiting payment** (to Finance).
+    - Invoice **higher** than the PO → the budget is checked for the increase and it goes back to the **commissioner** first.
 
-16. **Department Staff —** Submits a Budget Transfer Request to Finance, identifying the account with available funds to be transferred and the account to receive the funds.
-17. **Finance Department —** Reviews the request and, if funds are available, processes the transfer.
-18. **Department Staff —** Once Finance confirms the transfer is complete, resubmits the Requisition. The system will run a new budget check.
+POs waiting more than 30 days for an invoice are flagged in amber in your queue.
+
+### E. Payment
+
+12. **Finance Department —** Records the payment (date, method, check number or other reference, amount). The requisition becomes **Paid** and stops holding budget.
+13. **Finance Department —** May **return** a requisition to you with a note (for example, a missing page); fix it from **My queue** and resubmit.
+
+### F. Not enough budget
+
+14. **Department Staff —** If submit is blocked with "Insufficient funds … short by $X," do not order. Submit a budget transfer to move funds to that line (see [Budget Transfer Flow](Budget-Transfer-Flow)), or lower the amount.
+15. **Department Staff —** Once the transfer is finalized, open the draft and **Submit** again.
+
+### G. Withdraw, reject, cancel
+
+- **Withdraw** — you may withdraw your requisition while it is awaiting the commissioner or Finance (it becomes Void; the number is kept).
+- **Rejected** — read the reason, then use **Copy as new** to start a corrected one.
+- **Cancel after the PO is issued** — ask Finance; only Finance can void it, and you must tell the vendor.
+- **Changes after submit** — amounts and budget lines cannot be changed. Void it (through Finance) and submit a new requisition.
+
+## Vendors
+
+**Vendors** (under FINANCES) lists every vendor. Anyone who can raise a requisition can add or correct a vendor's name, address, phone or email, and upload a **W-9** or **certificate of insurance**. Search before adding — duplicates are refused. Changing a vendor never changes a PO already issued. Only Finance can make a vendor inactive.
+
+## Requisitions entered before 11/12/2026
+
+- All 130 requisitions from the old Cognito form (**2026-33 to 2026-162**) are in MMFS as history, with their files and the original Cognito PO PDF attached. Search for them under **Requisitions → All**.
+- They show **"Approved in Cognito — no approver recorded."** They are marked **Paid** (or Rejected if Cognito denied them) and do **not** hold any budget — their spending is already in the year-to-date figures.
+- Cognito POs already sent to vendors remain valid.
+- New numbers continue from **2026-163**.
 
 ## Important Reminders
 
-- Do not commit to a vendor before a PO is in hand. Unauthorized commitments may not be honored for payment.
-- The PO must accompany the invoice when submitted to Finance. Invoices without a matching PO will be returned to the department.
-- A separate Requisition is required for each purchase of $500 or more. Purchases may not be split to stay under the threshold.
-- Contact Finance with questions about budget availability before submitting a Requisition.
+- Do not order or commit to a vendor before the PO is issued. Unauthorized commitments may not be honored for payment.
+- Make sure the vendor's invoice shows the PO number, and attach it to the requisition — do not hand invoices to Finance separately.
+- A separate requisition is required for each purchase of $500 or more. Purchases may not be split to stay under a threshold; the approvers see other recent requisitions to the same vendor.
+- Budget figures come from the latest monthly data load, not real time. Requisitions already submitted are subtracted as **Open**. If a balance looks wrong, contact Finance before submitting.
+- The system does not send email for requisitions at this time. Check **My queue** and, for approvers, **Waiting for my approval** and the Dashboard.
 
 ## Related Documents
 
-- Budget Transfer Request Procedure *(to be published)*
+- [Procurement Policy](Procurement-Policy) — quote and bid requirements and exceptions
+- [Budget Transfer Flow](Budget-Transfer-Flow) — when a requisition is blocked for insufficient funds
+- [Financial Policies](Financial-Policies)
 - Invoice Payment Procedure *(to be published)*
-- [Financial Policies](Financial-Policies) — City purchasing policy and related financial policies
