@@ -10,3 +10,4 @@ Policies and procedures covering purchasing, requisitions, and purchase orders.
 ## Procedures
 
 - [Requisitions and Purchase Orders](./Requisitions-and-Purchase-Orders)
+- [Prevailing Wage Schedule (PRC Number)](./Prevailing-Wage-Schedule-(PRC-Number))
