@@ -2,7 +2,7 @@
 
 **Chapter:** Procurement
 **Effective Date:** 11/12/2026
-**Last Revised:** 11/11/2026
+**Last Revised:** 11/16/2026
 **Maintained By:** Finance Department
 
 ## Overview
@@ -86,11 +86,12 @@ After-the-fact requisitions must give a reason (credit card, standing order, eme
 | **PO issued — awaiting invoice** | PO issued. Waiting in **your queue** for the invoice. | You |
 | **Invoice over PO — awaiting commissioner** | The invoice is higher than the PO. | Commissioner |
 | **Awaiting payment** | Invoice attached, receipt confirmed. | Finance |
+| **Ready to print** | Finance has scheduled the payment date; the check is not printed yet. Shown as "Ready to print — payment {date}". | Finance |
 | **Paid** | Finance recorded the payment. | — |
 | **Rejected** | Rejected with a reason. Final — use **Copy as new** to start again. | You |
 | **Void** | Withdrawn or cancelled. Final. | — |
 
-A submitted requisition **holds its amount against the budget line** from the moment it is submitted until it is Paid, Rejected or Void, so two people cannot spend the same dollars.
+A submitted requisition **holds its amount against the budget line** from the moment it is submitted until it is Paid, Rejected or Void (Ready to print still holds it), so two people cannot spend the same dollars.
 
 ## Procedure
 
@@ -101,7 +102,7 @@ flowchart LR
   B -->|"$5,000 and over"| C["<b>3 · Finance</b><br/>Approves"]
   C --> D
   D --> E["<b>4 · You</b><br/>Attach invoice,<br/>confirm receipt"]
-  E --> F["<b>5 · Finance</b><br/>Records payment"]
+  E --> F["<b>5 · Finance</b><br/>Ready to print, then<br/>records the check"]
   F --> G(["Paid"])
 ```
 
@@ -152,13 +153,14 @@ POs waiting more than 30 days for an invoice are flagged in amber in your queue.
 
 ### E. Payment
 
-12. **Finance Department —** Records the payment (date, method, check number or other reference, amount). The requisition becomes **Paid** and stops holding budget.
-13. **Finance Department —** May **return** a requisition to you with a note (for example, a missing page); fix it from **My queue** and resubmit.
+12. **Finance Department —** Schedules the payment with **Ready to print**: picks the payment date (method Check by default, amount = invoice total). No check number yet. The requisition moves to the **Ready to print** tab, and you see **"Ready to print — payment {date}"**.
+13. **Finance Department —** After the checks print, opens each one from the Ready to print tab and clicks **Record payment**. The date, method and amount are already filled in; the **check number** (or other reference) is required. The requisition becomes **Paid** and stops holding budget. For EFT or credit-card payments Finance may record the payment directly from Awaiting payment.
+14. **Finance Department —** May **return** a requisition to you with a note (for example, a missing page); fix it from **My queue** and resubmit.
 
 ### F. Not enough budget
 
-14. **Department Staff —** If submit is blocked with "Insufficient funds … short by $X," do not order. Submit a budget transfer to move funds to that line (see [Budget Transfer Flow](Budget-Transfer-Flow)), or lower the amount.
-15. **Department Staff —** Once the transfer is finalized, open the draft and **Submit** again.
+15. **Department Staff —** If submit is blocked with "Insufficient funds … short by $X," do not order. Submit a budget transfer to move funds to that line (see [Budget Transfer Flow](Budget-Transfer-Flow)), or lower the amount.
+16. **Department Staff —** Once the transfer is finalized, open the draft and **Submit** again.
 
 ### G. Withdraw, reject, cancel
 
