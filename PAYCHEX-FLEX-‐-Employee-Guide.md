@@ -1,188 +1,258 @@
-# Paychex Flex Employee Guide
-*For all City of Mechanicville staff*
+# PAYCHEX FLEX - Employee Guide
+*Clocking in · Time off · Pay stubs · Direct deposit · W-2s*
 
-> This guide walks through everything you need to know to use Paychex Flex, from logging in for the first time to requesting time off and viewing your pay.
-
-**Effective Date:** TBD
-**Approved By:** TBD
+**Prepared By:** Lauren Cappola
+**Effective Date:** November 2026
 **Departments:** All Departments
-**Supersedes:** None — new procedure
+**Supersedes:** Earlier draft of this page
 
-## What's Inside
+Dear City of Mechanicville employees,
 
-1. Getting Started
-2. Clocking In & Out
-3. Requesting Time Off
-4. Viewing Your Time Card & Pay
-5. Updating Your Info
-6. FAQs / Troubleshooting
+The City runs time and payroll through Paychex Flex. Your Paychex Flex account is where you clock in and out, approve your hours, request time off, see your pay stubs, update your direct deposit and tax withholding, and get your W-2 each year. You can use it on your phone or on a computer, whenever it suits you.
 
-## 1. Getting Started: Onboarding, Logging In & Your Dashboard
+This guide walks you through everything step by step, from accepting your invitation text to reading your pay stub. A few things to keep in mind:
 
-### New Hire Onboarding
+- **Payday is Thursday.** Payroll is processed every other Monday, and pay is issued that Thursday.
+- **Approve your time card every pay period.** Your approval is your digital signature, and it must be done before the 12:00 pm Monday payroll cutoff.
+- **Time off only pays once it's approved.** Submit your requests in Paychex Flex and confirm they've been approved.
+- **Check every stub.** If your hours or rate look wrong, tell your timecard administrator right away so it can be corrected on the next payroll.
+- **Protect your account.** Paychex will never ask for your password by phone or email.
 
-1. New hires receive an account invite link to Paychex Flex. This invite is sent by your department's payroll administrator.
-2. Complete the step-by-step onboarding process in Paychex. You'll create your username, password, security questions, and security PIN.
-3. Complete your onboarding documents, such as your I-9, retirement opt-in, and benefits opt-in.
+The screenshots in this guide come from a real account, with all personal information and pay amounts covered.
 
-### Logging In & Reviewing Your Dashboard
+For day-to-day questions, start with your department's timecard administrator. For anything urgent, please reach out to me. I am happy to help.
 
-4. Log in using the username you created during onboarding.
-5. You'll land on your Dashboard. Take a minute to review it — this is your home base in Paychex Flex.
-6. The dashboard can be customized using **Manage Tiles**, found in the top right corner of the screen.
-7. Complete any required training listed under the **Tasks** tile.
-8. Confirm your **Clock In / Clock Out** tile is visible on your dashboard (this is where you'll punch in and out each day).
-9. Confirm your assigned company is correct, shown in the top left under your name. If it's incorrect, click the dropdown and select **City of Mechanicville**.
-10. Find the **Check Stubs Timeline** tile — this is where you can see all your check stubs.
+Sincerely,
 
-<img width="800" alt="Your Dashboard: #1 Manage Tiles, #2 Tasks, #3 Clock In/Out tile, #4 Assigned Company, #5 Check Stubs Timeline" src="https://github.com/user-attachments/assets/86a57c81-1493-4646-a715-b7176851dabd" />
+**Lauren Cappola**
+Payroll Administrator, City of Mechanicville
+lauren.cappola@mechanicvilleny.gov · 202-816-2257
 
-*Your Dashboard: #1 Manage Tiles, #2 Tasks, #3 Clock In/Out tile, #4 Assigned Company, #5 Check Stubs Timeline*
+## Welcome
 
-## 2. Clocking In & Out
+Paychex Flex is where every City of Mechanicville employee clocks in, approves their hours, requests time off, views pay stubs, updates direct deposit and tax withholding, and gets W-2s. You can use it on a computer or on the free Paychex Flex mobile app.
 
-### DPW: Badge Punch System
+| At a glance | |
+|---|---|
+| **Pay schedule** | Biweekly (every other week) |
+| **Payroll processed** | Every other Monday |
+| **Payday** | Thursday after payroll Monday |
+| **Payroll cutoff** | 12:00 pm on payroll Monday |
+| **First contact** | Your department's timecard administrator |
+| **Paychex Super Administrator** | Lauren Cappola · lauren.cappola@mechanicvilleny.gov-· 202-816-2257 |
 
-If you are a DPW member who works at the DPW department or the City garage, you must punch in using the time clock badge punch-in system.
+Paychex cannot change your pay, hours, or contract rates. Questions about those go to your supervisor or City payroll, not Paychex.
 
-1. Tap your badge at the bottom of the time clock.
-2. Your name should pop up after the beep.
-3. Click **Clock-In**.
-4. Click **Continue** at the job assignment screen.
-5. If you're working as a Heavy Equipment Operator that day, be sure to change the job assignment to reflect that.
+## Getting Started
 
-### All Other Staff: Clocking In & Out on the Dashboard
+Your payroll administrator will send you a text message invitation to create your Paychex Flex account. Your account setup and new-hire paperwork are all done in Paychex Flex. Most people sign up and fill out their documents on their phone, but you can also use a laptop or computer.
 
-1. Navigate to your **Clock In / Clock Out** tile on the Dashboard.
-2. Click the circular green button, then click **Clock In**.
+1. Open the text message invitation and tap the link. If you'd rather use a laptop, you can open the link there instead.
+2. Follow the step-by-step onboarding. You'll create your username, password, security questions and security PIN, and set up security verification (a code by text or email each time you sign in).
+3. Fill out your personal information: address, phone, personal email and emergency contacts.
+4. Complete your onboarding documents, including:
+   - I-9 (bring your identity documents to be reviewed in person)
+   - Federal W-4 and NYS IT-2104 (tax withholding)
+   - NYSLRS retirement opt-in
+   - Health insurance and benefits opt-in
+   - Direct deposit
+   - Any other forms assigned to you
+5. Submit each document. Payroll reviews them, and they must be complete before your first payday.
+6. Afterward, download **Paychex Flex** from the App Store or Google Play and sign in with the same username.
 
-<img width="800" alt="Clock In button on Dashboard" src="https://github.com/user-attachments/assets/83188274-38ec-4d8b-88d1-bf4df05e9d92" />
+> **Forgot your password or locked out?** On the sign-in page, use **Forgot username/password**, or click the blue **?** at the bottom right for the Paychex Login Assistant. If you still can't get in, contact your department's timecard administrator.
 
-3. Verify your details on the Edit Details screen (Org, Job Costing, Labor Distribution), then click **Clock In** in the top right.
+## Finding Your Way Around
 
-<img width="800" alt="Edit Details screen" src="https://github.com/user-attachments/assets/5f3211cb-b230-4366-b5a2-2d2112a245ee" />
+After you sign in you land on the **Dashboard**, your home base. The menu on the left takes you everywhere else. The first time you sign in:
 
-4. You're now clocked in. Your dashboard will show "Working since [time]" with a red **Clock Out** button.
+- Check that the company in the top left says **City of Mechanicville**. If not, click the dropdown and select it.
+- Complete any required training listed in the **Tasks** tile.
+- Make sure the **Clock In / Clock Out** tile is on your Dashboard. Use **Manage Tiles** (top right) to add, remove or rearrange tiles.
 
-<img width="800" alt="Working since with Clock Out button" src="https://github.com/user-attachments/assets/92f750e5-cc2e-48ac-8309-1834983b5c6d" />
+<img width="800" alt="The Paychex Flex Dashboard, with the left menu and tiles" src="https://github.com/user-attachments/assets/f22ac18a-1500-4754-83e3-aa61a8a06853" />
 
-5. To clock out, click the red **Clock Out** button.
+*The Paychex Flex Dashboard, with the left menu and tiles*
 
-> **Note:** If you forget to punch, notify your time administrator for your department as soon as possible to fix your time.
+| Dashboard tile | What it's for |
+|---|---|
+| **Time clock (blue tile)** | Clock in and out, start a meal break, or transfer departments (DPW staff at the DPW or City garage use the badge time clock instead) |
+| **Time Off** | Your leave balances and time off requests; View All for details |
+| **Check stubs timeline** | Your latest pay dates; click one to open that stub |
+| **Tax Documents** | Your W-2s; View All for every year |
+| **Tasks** | Training and forms waiting for you, such as new-hire documents |
 
-### Best Practices
+| Left menu | What's there |
+|---|---|
+| **My Profile** | Address, phone, email, emergency contacts; the User tab for your username, password and security PIN |
+| **My Pay** | Tabs for Compensation, Pay History, Earnings & Deductions, Direct Deposit and Taxes |
+| **Time & Attendance** | Your hours for the pay period, where you approve your time card |
+| **My Documents** | Forms and documents you've signed or been sent |
+| **Help Center / Chat now** | Paychex help for sign-in and app questions |
 
-- Double check that your punch was taken before walking away.
-- Set a timer on your phone for clocking in and clocking out to help prevent missed punches.
+**My Pay → Compensation** shows your pay rate and pay frequency (bi-weekly).
 
-## 3. Requesting Time Off
+<img width="500" alt="My Pay, Compensation tab" src="https://github.com/user-attachments/assets/dfc26f82-4f5e-4833-8685-3798e445350c" />
 
-1. From your Dashboard, find the **Time Off** tile and click **View All**.
+*My Pay, Compensation tab*
 
-<img width="800" alt="Time Off tile" src="https://github.com/user-attachments/assets/319b1a28-0160-4436-b623-4240b1919947" />
+## Clocking In and Out
 
-2. In the Time Off panel, click **Request Time Off**.
+### DPW: Badge Time Clock
 
-<img width="800" alt="Time Off panel" src="https://github.com/user-attachments/assets/9010dee7-a867-4e82-8dfe-420028d9745d" />
+DPW staff who work at the DPW department or the City garage punch in on the badge time clock.
 
-3. Fill out the request: select a **Type** (which balance to use, such as Vacation or Sick), choose your **From** and **To** dates, and add a note about the time you're requesting.
+1. Tap your badge at the bottom of the time clock. Your name pops up after the beep.
+2. Click **Clock-In**.
+3. Click **Continue** at the job assignment screen. If you're working as a Heavy Equipment Operator that day, change the job assignment first.
+
+### All Other Staff: The Dashboard
+
+1. On your Dashboard, find the **Clock In / Clock Out** tile.
+2. Click the green circle button, then **Clock In**.
+3. Check your details on the **Edit Details** screen (Org, Job Costing, Labor Distribution), then click **Clock In** at the top right.
+4. The tile now shows *Working since [time]* with a red **Clock Out** button. Click it when you leave.
+
+> **Forgot to punch?** Tell your department's timecard administrator as soon as possible so they can fix your time.
+
+**Tips:** Make sure your punch went through before you walk away, and set a phone reminder for clocking in and out.
+
+## Approving Your Time Card
+
+At the end of every pay period you must approve your own hours. Your approval is your digital signature that the hours are accurate.
+
+1. In the left menu, click **Time & Attendance**.
+2. Scroll down to the timeline of your hours for the pay period and check them.
+3. Click **Approve All**.
+
+If something is wrong, tell your timecard administrator before you approve. Time cards must be approved before the 12:00 pm Monday payroll cutoff.
+
+## Pay Stubs
+
+Your pay stub for each Thursday payday appears in Paychex Flex once payroll is processed.
+
+1. On the Dashboard, find the **Check stubs timeline** tile and click a pay date, or click **View all check stubs**.
+2. The **Check stubs** page lists every check for the year. Use the year menu at the top right to see past years.
+3. Click a date to open that stub. To print or save, click **View PDF**. To get several at once, tick the boxes beside the dates and click **View PDF** for one combined file.
+
+<img width="700" alt="The Check stubs page (amounts hidden)" src="https://github.com/user-attachments/assets/affc04e8-e5fe-4fe8-8a52-0b9bbdf293e3" />
+
+*The Check stubs page (amounts hidden)*
+
+Amounts are hidden by default on the Dashboard; click the eye icon next to a pay date to show them.
+
+### Reading Your Stub
+
+| Section | What it shows |
+|---|---|
+| **Pay Period / Net Pay** | The two weeks this check covers, and your take-home pay |
+| **Gross Earnings** | Total pay before anything comes out; click the arrow for hours, rate and pay type |
+| **Deductions** | Health insurance, NYSLRS retirement, union dues, deferred comp, if you have them |
+| **Withholdings** | Taxes: Social Security, Medicare, federal income tax, NY income tax, NY disability and paid family leave |
+| **Net Pay** | What you take home |
+| **Net Pay Allocation** | Which bank account(s) the money went to |
+| **Hours Summary** | Total hours paid on this check |
+
+<img width="700" alt="An open check stub (amounts hidden)" src="https://github.com/user-attachments/assets/1d82c8fa-6638-4ff8-9dc2-43e91f6d2783" />
+
+*An open check stub (amounts hidden)*
+
+The PDF version shows the same information plus year-to-date totals for each line.
+
+<img width="650" alt="The PDF check stub (personal details and amounts hidden)" src="https://github.com/user-attachments/assets/0474a235-d26a-4d1f-9a19-0e637e4a26c9" />
+
+*The PDF check stub (personal details and amounts hidden)*
+
+> **Something look wrong?** If hours or a rate look wrong, tell your timecard administrator and City payroll right away so it can be fixed on the next payroll.
+
+## Direct Deposit
+
+Changes made before the payroll cutoff (12:00 pm on payroll Monday) apply to that Thursday's payday; later changes go to the next one.
+
+1. Open **My Pay** in the left menu and choose the **Direct Deposit** tab.
+2. Under **Direct deposit accounts**, click **+ Add bank account**, or click **Edit** to change an existing account.
+3. Enter the routing and account numbers and choose checking or savings.
+4. Choose the amount: a percent, a fixed dollar amount, or the remainder of your net pay.
+5. Click **Save**.
+
+You can split pay across more than one account; one account must be set to receive the remainder. Keep your old account open until you see a deposit land in the new one.
+
+Besides your own bank account, this tab also offers Paychex Pay and PayPal. Neither is required to get paid.
+
+<img width="800" alt="My Pay, Direct Deposit tab (bank details hidden)" src="https://github.com/user-attachments/assets/5c18bbfd-61db-411f-ade2-39d3107c2e0e" />
+
+*My Pay, Direct Deposit tab (bank details hidden)*
+
+## Tax Withholding
+
+Federal withholding follows your Form W-4; New York State and local withholding follows Form IT-2104.
+
+1. Open **My Pay** in the left menu and choose the **Taxes** tab.
+2. **Federal:** click the **Federal Income Tax** row to open and update your W-4.
+3. **New York State:** click **Get Started** under *Need to make changes to your state taxes?*, or click the **New York State Income Tax** row.
+4. Review your entries, sign, and save.
+
+<img width="800" alt="My Pay, Taxes tab" src="https://github.com/user-attachments/assets/725e29a1-4c6f-4d24-81a3-05a763a4d19f" />
+
+*My Pay, Taxes tab*
+
+If Paychex Flex does not let you edit taxes, fill out a new [W-4](https://www.irs.gov/forms-pubs/about-form-w-4) or [IT-2104](https://www.tax.ny.gov/forms/withholding_cur_forms.htm), sign it, and give it to City payroll. Use the [IRS Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator) if you are unsure what to enter. City payroll cannot give tax advice.
+
+## W-2s and Year-End Forms
+
+W-2s are issued by January 31 each year and appear on your Dashboard in the Tax Documents tile (click View All), and in **My Documents**. The tile also lets you file your taxes with TurboTax or H&R Block.
+
+- **Go paperless:** consent to electronic W-2 delivery in Paychex Flex and you will not receive a paper copy by mail.
+- **Past years:** prior W-2s issued through Paychex stay available to download. W-2s from before the City moved to Paychex come from City payroll.
+- **Wrong address on your W-2?** Update your address (next section) and tell City payroll before mid-January.
+
+## Personal Information
+
+Open **My Profile** in the left menu to update:
+
+- Home address (this changes your W-2 mailing address)
+- Phone numbers and personal email
+- Emergency contacts
+
+To change your username, password, security questions or security PIN, open **My Profile** and click the **User** tab at the top.
+
+Name changes, marital status for benefits, and anything involving pay rate or title go through City payroll, not the app.
+
+## Time Off
+
+Your leave balances (such as vacation and sick) appear in the **Time Off** tile on your Dashboard. Accrual rules come from your union contract (PBA or CSEA) or City policy.
+
+**To request time off:**
+
+1. On your Dashboard, find the **Time Off** tile and click **View All**.
+2. Click **Request Time Off**.
+3. Choose the **Type** (which balance to use, such as Vacation or Sick), the **From** and **To** dates, and add a note.
 4. Click **Submit**.
+5. Check the **Requests** tab (Upcoming / History) for the status, and follow up with your timecard administrator to confirm it's approved.
 
-<img width="800" alt="Time off request form" src="https://github.com/user-attachments/assets/731fadea-a386-466f-a62c-2ba6478fb879" />
+Nothing pays out until your request is approved.
 
-5. Nothing pays out until your request is approved. Use the **Requests** tab (Upcoming / History) to check the status, and follow up with your time card administrator to confirm it's been approved.
+If you don't accrue sick or vacation time, you can't use the request system. Tell your timecard administrator directly when you'll be out.
 
-<img width="800" alt="Requests tab" src="https://github.com/user-attachments/assets/e613e45d-a9aa-43b0-903a-610da5f3408e" />
+## Troubleshooting and FAQ
 
-> **Note:** You can only use the time off request system if you accumulate sick, vacation, etc. If you don't accrue this type of time off, you'll need to notify your time card administrator directly so they know you won't be attending. It won't be reflected in the system.
+| Problem | What to do |
+|---|---|
+| **Can't sign in** | Click **Forgot Password** on the sign-in page and follow the prompts; then contact your timecard administrator |
+| **No invitation text** | Ask payroll to confirm your cell phone number on file and resend the invitation |
+| **Forgot to punch** | Tell your timecard administrator as soon as possible |
+| **App not syncing or punch didn't register** | Close and reopen the app and check your internet connection; if it still didn't register, tell your timecard administrator |
+| **Pay is missing or short** | Check your stub's hours, then contact your timecard administrator the same day |
+| **Deposit went to an old account** | Contact City payroll right away |
+| **W-2 is missing** | Confirm your address, check the Tax Documents tile, then contact payroll |
 
-## 4. Viewing Your Time Card & Pay
+> **Stay safe:** Paychex never asks for your password by phone or email. Report suspicious messages to City payroll.
 
-### Viewing & Approving Your Hours
-
-1. From your Dashboard, go to the left menu and click **Time and Attendance**.
-
-<img width="800" alt="Time and Attendance menu" src="https://github.com/user-attachments/assets/2661c2db-0b93-49c6-90e9-20057e58ee54" />
-
-2. Scroll down until you see a timeline of your hours worked for the week.
-3. At the end of every pay period, review your hours for accuracy and click **Approve All**.
-
-<img width="800" alt="Approve All button" src="https://github.com/user-attachments/assets/b7328712-8359-4093-8b83-03e361062910" />
-
-> **Note:** Your approval is your digital signature and confirms the hours you reported are accurate. You are required to approve your hours every pay period.
-
-### Viewing & Downloading Pay Stubs
-
-4. On your Dashboard, click **View All Check Stubs** in the Check Stubs Timeline tile.
-5. From here, you can view and download PDFs of all your check stubs.
-
-<img width="800" alt="Check Stubs Timeline" src="https://github.com/user-attachments/assets/e5a46da1-a417-4ac0-9db2-848abf985cf0" />
-
-6. Select a check date (or multiple) and click **View PDF** to open or download your stub.
-
-<img width="800" alt="View PDF for check stub" src="https://github.com/user-attachments/assets/f0422ffd-702a-41f6-b9ab-2f3a4cf8b30f" />
-
-### Viewing Tax Documents
-
-7. On your Dashboard, navigate to the **Tax Documents** tile and click **View All**.
-8. Once W-2s are created for the year, they'll be available here.
-
-<img width="800" alt="Tax Documents tile" src="https://github.com/user-attachments/assets/8b61b5b7-f744-4b52-bb68-51dbd239092c" />
-
-9. This same portal also lets you file your taxes using TurboTax or H&R Block, if you'd like to.
-
-<img width="800" alt="File taxes with TurboTax or H&R Block" src="https://github.com/user-attachments/assets/e2dc7ea9-80a2-4666-b1a5-d64dee2137ff" />
-
-## 5. Updating Your Info
-*Address, direct deposit, and tax withholding changes*
-
-### My Profile
-
-1. Navigate to the left menu and select **My Profile**.
-2. Here you can change any of your personal information.
-
-<img width="800" alt="My Profile screen" src="https://github.com/user-attachments/assets/44453229-4b50-49f7-ab45-5f234f543040" />
-
-3. On the top tab, select **User** to navigate to your user information. Here you can edit your username, password, security questions, and security PIN.
-
-<img width="800" alt="User tab" src="https://github.com/user-attachments/assets/b92afdca-f77d-4ea8-aa64-2fcfe74ab090" />
-
-### Direct Deposit & Pay Details
-
-4. On the left menu, click **My Pay**. Here you can change your direct deposit info, review your deductions, and more.
-
-<img width="800" alt="My Pay screen" src="https://github.com/user-attachments/assets/1389e69c-0e24-4b79-a7df-b9b6bf1193c4" />
-
-5. To change or add direct deposit info, click the **Direct Deposit** tab. Here you can choose to get paid using Paychex Pay, PayPal, or your own direct deposit info.
-
-<img width="800" alt="Direct Deposit tab" src="https://github.com/user-attachments/assets/75938cf1-099e-43f3-9072-c4046b0317a5" />
-
-## 6. FAQs / Troubleshooting
-
-### Forgot Password
-
-On the login page, click **Forgot Password** and follow the prompts to reset it using your email or phone on file. If you're still unable to log in, contact your department's timecard administrator for help.
-
-### App Not Syncing / Punch Didn't Register
-
-Close and reopen the app, and double check you have a working internet connection, then try again.
-
-If your punch still doesn't register, notify your timecard administrator as soon as possible so they can manually correct your time.
-
-### Who to Contact
-
-For any issues, reach out to your department's timecard administrator first.
-
-For urgent issues, or if you can't get in contact with your timecard administrator, these should be relayed to the company's Super Administrator, currently Lauren Cappola.
-
-## Related Resources
-
-- [Payroll Time and Attendance Administration](Payroll-Time-and-Attendance-Administration) — timesheet review and approval procedure (administrator-facing)
-- [Paychex Flex Management Checklist](Paychex-Flex-Management-Checklist) — daily/weekly management tasks (administrator-facing)
-- Source document: `PAYCHEX FLEX.docx`
+**Who to contact:** your department's timecard administrator first. For urgent issues, or if you can't reach them, contact the City's Paychex Super Administrator, Lauren Cappola · lauren.cappola@mechanicvilleny.gov · 202-816-2257.
 
 ## Revision History
 
 | Version | Date | Author | Notes |
 |---|---|---|---|
-| 0.1 (Draft) | August 2026 | Finance | Initial draft, adapted from PAYCHEX FLEX.docx. |
+| 0.2 | November 2026 | Lauren Cappola (Payroll) | Full rewrite from Paychex_Flex_Employee_Guide.docx — adds cover letter, at-a-glance table, dashboard/menu reference tables, and new screenshots with personal data covered. |
+| 0.1 (Draft) | August 2026 | Finance | Initial draft. |
